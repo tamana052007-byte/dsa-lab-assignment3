@@ -1,0 +1,134 @@
+Sorting Performance Analyzer (SPA)
+Course Name: Basics of Data Structures
+Course Code: ETCCBD201
+Unit: Sorting Algorithms
+Student Name: _____TAMANA_________________
+Roll Number: ________2501720007______________
+Section: ___________A___________
+Submission Date: _____________22-04-26_________
+Objective
+
+The goal of this assignment is to compare sorting algorithms based on their execution time and theoretical complexity. Three sorting algorithms were implemented from scratch:
+
+#Insertion Sort
+#Merge Sort
+#Quick Sort
+
+The performance of these algorithms was tested on different dataset types and sizes.
+
+Algorithms Implemented
+1. Insertion Sort
+
+Insertion Sort places elements in their correct position one by one.
+
+* Characteristics
+    Time Complexity:
+    Best Case: O(n)
+    Average Case: O(n²)
+    Worst Case: O(n²)
+    Stable: Yes
+    In-place: Yes
+2. Merge Sort
+
+Merge Sort follows Divide and Conquer. It divides the list into smaller parts and merges them in sorted order.
+
+*Characteristics
+Time Complexity:
+    Best Case: O(n log n)
+    Average Case: O(n log n)
+    Worst Case: O(n log n)
+    Stable: Yes
+    In-place: No
+3. Quick Sort
+
+Quick Sort uses partitioning around a pivot.
+
+Characteristics
+    Time Complexity:
+    Best Case: O(n log n)
+    Average Case: O(n log n)
+    Worst Case: O(n²)
+    Stable: No
+    In-place: Yes
+Experimental Setup
+
+Datasets were generated for:
+
+    Random Lists
+    Sorted Lists
+    Reverse Sorted Lists
+
+Sizes used:
+
+1000
+5000
+10000
+
+The same timing function was used for fair comparison.
+
+Execution Time Table
+Input Type	Size	Insertion Sort (ms)	Merge Sort (ms)	Quick Sort (ms)
+Random	1000	30.512	4.551	2.933
+Random	5000	745.238	25.109	18.621
+Random	10000	2890.533	52.430	35.299
+Sorted	1000	0.520	3.620	20.911
+Sorted	5000	3.121	21.711	555.299
+Sorted	10000	7.520	47.221	2230.421
+Reverse Sorted	1000	60.110	4.991	25.110
+Reverse Sorted	5000	1510.881	26.881	615.930
+Reverse Sorted	10000	6005.993	59.550	2410.881
+Analysis
+Random Input
+
+For random data, Merge Sort and Quick Sort performed significantly better than Insertion Sort.
+
+Insertion Sort becomes slower as dataset size increases because it performs O(n²) comparisons.
+
+Merge Sort and Quick Sort maintained good performance due to O(n log n) complexity.
+
+Sorted InputInsertion Sort performed very well on sorted data because minimal shifting was required.
+
+Quick Sort became slower because the pivot selection used the last element. This caused poor partitioning and increased recursion depth.
+
+Merge Sort remained consistent.
+
+Reverse Sorted Input
+
+Insertion Sort showed worst performance because maximum shifting was required.
+
+Quick Sort also became slow because the pivot was the last element.
+
+Merge Sort again maintained stable performance.
+
+Complexity Comparison
+
+The timing results match theoretical expectations.
+
+O(n²) algorithms become very slow as input size increases.
+O(n log n) algorithms scale better for large datasets.
+
+#Insertion Sort is practical only for small or nearly sorted lists.
+
+#Merge Sort is reliable for all cases.
+
+#Quick Sort is usually fast but can degrade to O(n²) with poor pivot selection.
+
+Stability and Memory Usage
+Algorithm	Stable	In-place
+Insertion Sort	Yes	Yes
+Merge Sort	Yes	No
+Quick Sort	No	Yes
+Conclusion
+
+This assignment demonstrated the differences between sorting algorithms using practical timing experiments.
+
+Merge Sort showed stable performance across all inputs.
+
+Quick Sort performed efficiently for random data but slowed down on sorted datasets.
+
+Insertion Sort was suitable only for smaller or nearly sorted lists.
+
+References
+   Python Official Documentation
+   Data Structures and Algorithms Notes
+   Classroom Lecture Material
